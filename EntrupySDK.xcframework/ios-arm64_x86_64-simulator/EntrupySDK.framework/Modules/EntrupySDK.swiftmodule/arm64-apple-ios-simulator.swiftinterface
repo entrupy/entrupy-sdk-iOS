@@ -673,6 +673,7 @@ extension EntrupySDK::EntrupyApp {
   @objc dynamic public func startCapture(forItem item: [Swift::AnyHashable : Any], viewController: UIKit::UIViewController)
   @objc(startCaptureForItem:viewController:entryPoint:) dynamic public func startCapture(forItem item: [Swift::AnyHashable : Any], viewController: UIKit::UIViewController, entryPoint: EntrupySDK::EntrupyAnalyticsEntryPoint)
   @objc(startCaptureForItem:viewController:preResultHook:) dynamic public func startCapture(forItem item: [Swift::AnyHashable : Any], viewController: UIKit::UIViewController, preResultHook: @escaping (UIKit::UIViewController, EntrupySDK::EntrupyPreResultDecision) -> Swift::Void)
+  @objc(startCaptureForItem:viewController:options:) dynamic public func startCapture(forItem item: [Swift::AnyHashable : Any], viewController: UIKit::UIViewController, options: EntrupySDK::EntrupyCaptureOptions?)
   public func startCapture(forItem item: [Swift::String : Any], viewController: UIKit::UIViewController)
   public func startCapture(forItem item: [Swift::String : Any], viewController: UIKit::UIViewController, entryPoint: EntrupySDK::EntrupyAnalyticsEntryPoint)
   @objc dynamic public func searchSubmissions(at pageCursor: [Any], filters: [Any], startDate: Foundation::TimeInterval, endDate: Foundation::TimeInterval, paginationLimit: Swift::Int)
@@ -697,6 +698,12 @@ extension EntrupySDK::EntrupyApp {
   @objc deinit
   @objc final public func proceed()
   @objc final public func cancel()
+}
+@_inheritsConvenienceInitializers @objc(EntrupyCaptureOptions) final public class EntrupyCaptureOptions : ObjectiveC::NSObject {
+  @objc final public var showBrandFallback: Swift::Bool
+  @objc final public var preResultHook: ((UIKit::UIViewController, EntrupySDK::EntrupyPreResultDecision) -> Swift::Void)?
+  @objc override dynamic public init()
+  @objc deinit
 }
 public struct EntrupySearchItemsResult : Swift::Codable {
   public let metadata: EntrupySDK::EntrupySearchItemsResultMetadata
@@ -1075,12 +1082,14 @@ extension EntrupySDK::EntrupyCaptureFlowMenuViewModel {
 @objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency::MainActor @preconcurrency final public class EntrupyTwoColumnCell : UIKit::UICollectionViewCell {
   @_Concurrency::MainActor @preconcurrency public static let identifier: Swift::String
   @_Concurrency::MainActor @preconcurrency @objc override final public func prepareForReuse()
+  @_Concurrency::MainActor @preconcurrency final public func setCompact(_ isCompact: Swift::Bool)
   @_Concurrency::MainActor @preconcurrency final public func configure(with row: EntrupySDK::EntrupyCaptureFlowItemRow)
   @_Concurrency::MainActor @preconcurrency final public func configure(label: Swift::String, imageURL: Swift::String?)
   @objc deinit
 }
 @objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @_Concurrency::MainActor @preconcurrency final public class EntrupyTwoColumnView : UIKit::UIView {
   @_Concurrency::MainActor @preconcurrency @objc override final public func layoutSubviews()
+  @_Concurrency::MainActor @preconcurrency final public func setCompact(_ isCompact: Swift::Bool)
   @_Concurrency::MainActor @preconcurrency final public func configure(title: Swift::String, image: UIKit::UIImage? = nil)
   @_Concurrency::MainActor @preconcurrency final public func updateImage(_ image: UIKit::UIImage?, title: Swift::String)
   @objc deinit
@@ -1224,6 +1233,8 @@ public enum EntrupyAnalyticsEvent : Swift::String {
   case eventRegistrationExited
   case authenticationApiResult
   case editPasswordResult
+  case appUpdatePromptShown
+  case appUpdateCtaTapped
   case transferInitiateOpened
   case transferRecipientsLoaded
   case transferInitiateSubmitted
@@ -1246,6 +1257,9 @@ public enum EntrupyAnalyticsEvent : Swift::String {
   case tasksTabClosed
   case itemDetailsImageLoadSummary
   case mainMenuConfigRejected
+  case favoriteBrandAdded
+  case favoriteBrandRemoved
+  case favoriteBrandOpened
   public init?(rawValue: Swift::String)
   public typealias RawValue = Swift::String
   public var rawValue: Swift::String {

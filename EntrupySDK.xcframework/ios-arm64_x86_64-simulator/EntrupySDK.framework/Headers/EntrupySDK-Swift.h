@@ -477,6 +477,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) EntrupyApp *
 @class NSString;
 @class UIViewController;
 @class EntrupyPreResultDecision;
+@class EntrupyCaptureOptions;
 @class EntrupySearchQuery;
 @class NSError;
 @class EntrupyDetailViewConfiguration;
@@ -553,6 +554,19 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) EntrupyApp *
 ///
 /// \endcode
 - (void)startCaptureForItem:(NSDictionary * _Nonnull)item viewController:(UIViewController * _Nonnull)viewController preResultHook:(void (^ _Nonnull)(UIViewController * _Nonnull, EntrupyPreResultDecision * _Nonnull))preResultHook;
+/// Starts a capture with <code>EntrupyCaptureOptions</code>.
+/// Set <code>options.showBrandFallback = false</code> when your app has already chosen the brand and item
+/// type: if they match none of your account’s capture flows, the SDK calls
+/// <code>didCaptureFailWithError</code> with <code>ErrorCodeNoMatchingConfig</code> instead of letting the user
+/// browse for another one. See <code>EntrupyCaptureOptions.showBrandFallback</code> for the details.
+/// <code>nil</code> options behave like <code>startCapture(forItem:viewController:)</code>.
+/// \code
+/// let options = EntrupyCaptureOptions()
+/// options.showBrandFallback = false
+/// EntrupyApp.sharedInstance().startCapture(forItem: item, viewController: self, options: options)
+///
+/// \endcode
+- (void)startCaptureForItem:(NSDictionary * _Nonnull)item viewController:(UIViewController * _Nonnull)viewController options:(EntrupyCaptureOptions * _Nullable)options;
 /// Legacy: Search submissions (Objective-C compatible)
 /// Uses the Swift search service when enabled and falls back to the legacy Objective-C
 /// implementation while the migration is rolled out.
@@ -805,8 +819,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) EntrupyApp *
 /// Legacy: Cleanup user data (Objective-C compatible)
 /// This method calls the legacy Objective-C implementation.
 - (void)cleanup;
-/// Legacy: Intercept application background URL session (Objective-C compatible)
-/// During migration: Calls Objective-C implementation
+/// Handles EntrupySDK download events that occurred while the app was suspended.
+/// Call it from the AppDelegate’s <code>application(_:handleEventsForBackgroundURLSession:completionHandler:)</code>.
 /// \param application UIApplication instance
 ///
 /// \param identifier URL session identifier
@@ -872,6 +886,39 @@ SWIFT_CLASS("_TtC10EntrupySDK39EntrupyCaptureFlowMenuSectionHeaderView")
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
 - (void)prepareForReuse;
+@end
+
+/// Options for <code>EntrupyApp.startCapture(forItem:viewController:options:)</code>.
+/// The SDK reads the options when <code>startCapture</code> is called. Changing them afterwards does not
+/// affect a capture that has already started.
+SWIFT_CLASS_NAMED("EntrupyCaptureOptions")
+@interface EntrupyCaptureOptions : NSObject
+/// What happens when the item’s <code>brand</code> and <code>item_type</code> match none of the capture flows
+/// configured for your account.
+/// <ul>
+///   <li>
+///     <code>true</code> (default): the SDK shows its own “Not Found” screen with a Browse option, or a
+///     capture flow menu, so the user can pick another flow. It calls the optional
+///     <code>didOpenBrandFallback(forItem:)</code> delegate method first.
+///   </li>
+///   <li>
+///     <code>false</code>: the SDK shows no capture flow selection screen. It calls
+///     <code>didCaptureFailWithError</code> with <code>ErrorCodeNoMatchingConfig</code> instead. This includes an item
+///     with only a brand, only an item type, or neither, and a fingerprint Register item type
+///     that does not match.
+///   </li>
+/// </ul>
+/// Accounts without capture flows (legacy <code>product_category</code> integrations), or with none
+/// configured, keep today’s behaviour in both modes: an unresolved item fails with
+/// <code>ErrorCodeBadRequest</code>.
+/// When several flows share the same brand and item type, the SDK starts the first one in your
+/// account configuration, in both modes. Keep one flow per brand and item type if your app
+/// must control exactly which flow runs.
+@property (nonatomic) BOOL showBrandFallback;
+/// Same contract as <code>startCapture(forItem:viewController:preResultHook:)</code>. <code>nil</code> (default)
+/// submits the capture without pausing.
+@property (nonatomic, copy) void (^ _Nullable preResultHook)(UIViewController * _Nonnull, EntrupyPreResultDecision * _Nonnull);
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
 SWIFT_CLASS("_TtC10EntrupySDK30EntrupyDetailViewConfiguration")
@@ -1721,6 +1768,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) EntrupyApp *
 @class NSString;
 @class UIViewController;
 @class EntrupyPreResultDecision;
+@class EntrupyCaptureOptions;
 @class EntrupySearchQuery;
 @class NSError;
 @class EntrupyDetailViewConfiguration;
@@ -1797,6 +1845,19 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) EntrupyApp *
 ///
 /// \endcode
 - (void)startCaptureForItem:(NSDictionary * _Nonnull)item viewController:(UIViewController * _Nonnull)viewController preResultHook:(void (^ _Nonnull)(UIViewController * _Nonnull, EntrupyPreResultDecision * _Nonnull))preResultHook;
+/// Starts a capture with <code>EntrupyCaptureOptions</code>.
+/// Set <code>options.showBrandFallback = false</code> when your app has already chosen the brand and item
+/// type: if they match none of your account’s capture flows, the SDK calls
+/// <code>didCaptureFailWithError</code> with <code>ErrorCodeNoMatchingConfig</code> instead of letting the user
+/// browse for another one. See <code>EntrupyCaptureOptions.showBrandFallback</code> for the details.
+/// <code>nil</code> options behave like <code>startCapture(forItem:viewController:)</code>.
+/// \code
+/// let options = EntrupyCaptureOptions()
+/// options.showBrandFallback = false
+/// EntrupyApp.sharedInstance().startCapture(forItem: item, viewController: self, options: options)
+///
+/// \endcode
+- (void)startCaptureForItem:(NSDictionary * _Nonnull)item viewController:(UIViewController * _Nonnull)viewController options:(EntrupyCaptureOptions * _Nullable)options;
 /// Legacy: Search submissions (Objective-C compatible)
 /// Uses the Swift search service when enabled and falls back to the legacy Objective-C
 /// implementation while the migration is rolled out.
@@ -2049,8 +2110,8 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) EntrupyApp *
 /// Legacy: Cleanup user data (Objective-C compatible)
 /// This method calls the legacy Objective-C implementation.
 - (void)cleanup;
-/// Legacy: Intercept application background URL session (Objective-C compatible)
-/// During migration: Calls Objective-C implementation
+/// Handles EntrupySDK download events that occurred while the app was suspended.
+/// Call it from the AppDelegate’s <code>application(_:handleEventsForBackgroundURLSession:completionHandler:)</code>.
 /// \param application UIApplication instance
 ///
 /// \param identifier URL session identifier
@@ -2116,6 +2177,39 @@ SWIFT_CLASS("_TtC10EntrupySDK39EntrupyCaptureFlowMenuSectionHeaderView")
 - (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
 - (void)prepareForReuse;
+@end
+
+/// Options for <code>EntrupyApp.startCapture(forItem:viewController:options:)</code>.
+/// The SDK reads the options when <code>startCapture</code> is called. Changing them afterwards does not
+/// affect a capture that has already started.
+SWIFT_CLASS_NAMED("EntrupyCaptureOptions")
+@interface EntrupyCaptureOptions : NSObject
+/// What happens when the item’s <code>brand</code> and <code>item_type</code> match none of the capture flows
+/// configured for your account.
+/// <ul>
+///   <li>
+///     <code>true</code> (default): the SDK shows its own “Not Found” screen with a Browse option, or a
+///     capture flow menu, so the user can pick another flow. It calls the optional
+///     <code>didOpenBrandFallback(forItem:)</code> delegate method first.
+///   </li>
+///   <li>
+///     <code>false</code>: the SDK shows no capture flow selection screen. It calls
+///     <code>didCaptureFailWithError</code> with <code>ErrorCodeNoMatchingConfig</code> instead. This includes an item
+///     with only a brand, only an item type, or neither, and a fingerprint Register item type
+///     that does not match.
+///   </li>
+/// </ul>
+/// Accounts without capture flows (legacy <code>product_category</code> integrations), or with none
+/// configured, keep today’s behaviour in both modes: an unresolved item fails with
+/// <code>ErrorCodeBadRequest</code>.
+/// When several flows share the same brand and item type, the SDK starts the first one in your
+/// account configuration, in both modes. Keep one flow per brand and item type if your app
+/// must control exactly which flow runs.
+@property (nonatomic) BOOL showBrandFallback;
+/// Same contract as <code>startCapture(forItem:viewController:preResultHook:)</code>. <code>nil</code> (default)
+/// submits the capture without pausing.
+@property (nonatomic, copy) void (^ _Nullable preResultHook)(UIViewController * _Nonnull, EntrupyPreResultDecision * _Nonnull);
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
 SWIFT_CLASS("_TtC10EntrupySDK30EntrupyDetailViewConfiguration")

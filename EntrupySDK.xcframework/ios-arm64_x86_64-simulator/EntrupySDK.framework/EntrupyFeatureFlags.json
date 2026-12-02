@@ -34,5 +34,6 @@
     "photoQualityFallback": true,
     "instructionToastPosition": "top",
     "multipartUploadEnabled": false,
-    "appUpdatePolicy": false
+    "appUpdatePolicy": true,
+    "favoriteBrands": false
 }

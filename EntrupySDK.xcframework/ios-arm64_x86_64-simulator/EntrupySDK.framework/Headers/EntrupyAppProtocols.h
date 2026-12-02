@@ -69,6 +69,19 @@ Refer to the [SDK web documentation] for more details.
 /// Invoked if the capture timed out. Captures are automatically aborted if not completed within 2 hours.
 /// - Parameter item: The input dictionary supplied to the startCapture method
 -(void) didCaptureTimeoutForItem: (NSDictionary *_Nonnull) item;
+
+@optional
+/// Invoked just before the SDK presents its brand fallback instead of a capture flow: a "Not Found"
+/// screen with a Browse option, or the capture flow menu. This happens when the item's brand and
+/// item_type match none of your account's capture flows and `EntrupyCaptureOptions.showBrandFallback`
+/// is on (the default).
+///
+/// Use it to update in-view loading indicators. Do not present or dismiss view controllers from this
+/// method: the SDK presents its screen right after it returns. If the user closes the fallback without
+/// starting a capture, `didUserCancelCaptureForItem:` follows once. A capture the user starts from the
+/// fallback reports through the other callbacks as usual. Android: `CaptureCallback.onFallbackOpened()`.
+/// - Parameter item: The input dictionary supplied to the startCapture method
+-(void) didOpenBrandFallbackForItem: (NSDictionary *_Nonnull) item;
 @end
 
 @protocol EntrupySearchDelegate <NSObject>
