@@ -1216,6 +1216,13 @@ public enum EntrupyAnalyticsEvent : Swift::String {
   case duplicateSessionFound
   case duplicateSessionSearchFailed
   case duplicateSessionContinuedWithoutChecking
+  case compareIDScanStarted
+  case compareIDScanSucceeded
+  case compareIDScanFailed
+  case compareIDSubmitted
+  case compareLookupCompleted
+  case compareItemPickerClosed
+  case compareCapturePrepareCompleted
   case freshchatConversationStarted
   case sessionEndedShown
   case marketEdgeOpened
