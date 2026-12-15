@@ -27,6 +27,7 @@
     "identifierFirstSignIn": true,
     "passwordReset": true,
     "certificateTransfer": true,
+    "certificateTransferBulk": false,
     "searchFilterV2": true,
     "imageMemoryCacheV2": true,
     "postHog": true,
