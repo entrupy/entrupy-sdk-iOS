@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		zhF+uxsdRsVaH8ovAL5eTCxTwnY=
+		Yboc+Ow69Agv1fRUjQTUb/24K6Q=
 		</data>
 		<key>Base.lproj/EntrupyCaptureViewController.nib</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>EntrupyAlphaFeatureFlags.json</key>
 		<data>
-		0MOCSawmGBHWQrKFY1R6KKCKSKc=
+		Iiwk7lJD/Aax5kfamSnEYoLQZdE=
 		</data>
 		<key>EntrupyBannerView.nib</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>EntrupyFeatureFlags.json</key>
 		<data>
-		HiAA4uM+4V+4BG7zZgg+x6z+Z3U=
+		D3H6AMFCXgJ0qjd9lLlwnMUvsnE=
 		</data>
 		<key>EntrupyGalleryCollectionViewCell.nib</key>
 		<data>
@@ -318,7 +318,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ZLwDM4jkzp3xHMOZRbeUh5mxRrs=
+		s87K4x88n4EU9a7IaJucvhArcDg=
 		</data>
 		<key>Kanit-Bold.ttf</key>
 		<data>
@@ -346,43 +346,43 @@
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		/9pGpV9ozsc6MjqH3VaC5o66Gzg=
+		xZx/2KxavWSyUowtPCH9azxvO14=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		HSGhHLW9BYcgO1FqXMwd4pXRaLU=
+		Rq8OGdB5m+0NadzPghzTr+wIu5w=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		TWXztJiKMEWK/rykSW/KnSRe/9g=
+		p2He2Uz6JS4vkiYNnXFx3BzF/cA=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		HSGhHLW9BYcgO1FqXMwd4pXRaLU=
+		Rq8OGdB5m+0NadzPghzTr+wIu5w=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vG1LAkI+8gfgwg5S6Y65OBdQwyA=
+		vY5IbqaHZT634aQ7irADDEx82S0=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		/9pGpV9ozsc6MjqH3VaC5o66Gzg=
+		xZx/2KxavWSyUowtPCH9azxvO14=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		U9vguZ7QoHdOFgpBMnUIvpSkngc=
+		wojFJNi6z3JHFl1O44wSzK184yw=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		IzLpoSuXbemuGoH6aOK2peUska8=
+		3zS1L9dbNTPh4d/ySu39x1TaJHE=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		U9vguZ7QoHdOFgpBMnUIvpSkngc=
+		wojFJNi6z3JHFl1O44wSzK184yw=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		9tJ9Cc31Wvh0vSDLu53oxhTxvO8=
+		pyROmAwTD5IcEqPkMHowkoxq8E0=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -450,7 +450,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			lMW/kow5G8NZaFMzzGKXGxrb3VI=
+			wDG1ODZpRI0Kh/f54O4lZPx+9J0=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -549,7 +549,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aRdwlGU1DJfz2ZrV54kaA2eTOQQ=
+			08QzxV9o+us6ALpkzuNhMcSA1Bc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -674,7 +674,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			DQzWZM1gkJgdy3SJ0nrQ8GJpO5I=
+			pQdYuMlvfggP2nPkL0D9T0KYHfU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -692,7 +692,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			595VzAa4V0JufJX9NCeLRs27fy8=
+			SZhRBEKEIjWBbj+D/d72ZOkBBx4=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -704,7 +704,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			S+zWel2PNKD83WGcFjLpygIbq0sylkfH6N93AwjWg10=
+			HVufAm7d82ou86L2n9XJOM2dDYAy2stfJEcDQ/57ut4=
 			</data>
 		</dict>
 		<key>Base.lproj/EntrupyCaptureViewController.nib</key>
@@ -732,7 +732,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5CVNdYygPa6SzMvjjj8oEMhLruMtNywvMbhn1wXZ8w4=
+			LOSV3/tvxiFUUrExMsrNTZEKVjAXBGTyHgvUbJGyKWc=
 			</data>
 		</dict>
 		<key>EntrupyBannerView.nib</key>
@@ -837,7 +837,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ztPhez4ovJQLQ35iU0+u7pILjzdEaekOMnxYvNjZlvE=
+			xnMIIOdGgm3Tf9vtqWxdLlW+CCCROUWxHFW3caGY4Mw=
 			</data>
 		</dict>
 		<key>EntrupyGalleryCollectionViewCell.nib</key>
@@ -1292,70 +1292,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r1QyELcK1e8EjupMki+A/7hE7Oi9uEHzb08WaL5vH7U=
+			1SbiIbVXNBF7SB/huGdS0yepvflKXHK55tUOtUx5VIE=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zlFhU/208d9XH2/0WZ87/p6A19kKbVb2IeVhc0oQrMo=
+			Bki/1ovyMiUPyStChfJluAJDnOudTdFuunLgtn2O4gA=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			H7oOJtL3wQLHg0zWpvp5k1tpkylPiutO05+90RWKr8M=
+			6m2x8t0bexIRfeO4GXPuy4Ncr85uyUqIPuvR40Geo/4=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zlFhU/208d9XH2/0WZ87/p6A19kKbVb2IeVhc0oQrMo=
+			Bki/1ovyMiUPyStChfJluAJDnOudTdFuunLgtn2O4gA=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Tq4t6aGpHSjP/Wknpg2GI9HRHC0pczeHkZEsgFz0RlE=
+			gbTK7o0c3GaSihwDqD13fux0nLada5QKRl6c2URgueA=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			r1QyELcK1e8EjupMki+A/7hE7Oi9uEHzb08WaL5vH7U=
+			1SbiIbVXNBF7SB/huGdS0yepvflKXHK55tUOtUx5VIE=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BH/chIT/cWOXWfXExawgFjUco//vzDHwoq8WBcIjMkA=
+			yqe/cms/wNUZKg5Hf4dqU4RTg4jS49Hx9gZqaQA8eNk=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lI37mtnxbJEeS9J1Cq/NRblEkiYM4AWMfOOA6b7Z9uA=
+			qHLaFZbqiPRxVgO0wVNsjO0iTUFxwrBZy2iUTa89A4c=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BH/chIT/cWOXWfXExawgFjUco//vzDHwoq8WBcIjMkA=
+			yqe/cms/wNUZKg5Hf4dqU4RTg4jS49Hx9gZqaQA8eNk=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			SG61QBKnEtLEuGh+g65Pto4XQnw9QI8QlV+a81HJ8g0=
+			4eq2xnmOq+nc7ts/AryNZb7j5kU2PCrmM53v2JuN4hQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -1430,7 +1430,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8mi9pyx+yJJ7lMB3uJjxp4aD5nEnTGIVu3EJkhK96uE=
+			c4YPz1T8nzJJRRs7fqNdmfY+9lVm//kMVLyV+g7ISXw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1529,7 +1529,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8dPuEKGdiv2uvk+gIt35GCua4yHK11Zb0AZgdhyGrpM=
+			soFYso3+772A+jO0fiPNNvfdQePZxdo3UAGt5VxyXLc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1660,7 +1660,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IB3C8mV2UhkNMm2tBLPY1SxaT4wDwFHjepyPgVPq7DY=
+			iNSlhW6nV0QWs619vNJZv0m7kOVbvHI5lvYvkoJmQNs=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1678,7 +1678,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			U6N00PPvNBd7tZYY/GWzhLr35ygylRfKFrRw2DLi52A=
+			Z998qeJ6ipf6PL+1hcjuok3zyFmD6cGtgCKcjMCaax0=
 			</data>
 			<key>optional</key>
 			<true/>
