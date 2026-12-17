@@ -56627,6 +56627,26 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "EntrupySDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "EntrupySDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -72029,161 +72049,161 @@
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 116451,
+      "offset": 117008,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 118499,
+      "offset": 122592,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 118552,
+      "offset": 122645,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 177282,
+      "offset": 182822,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 177615,
+      "offset": 183155,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 178958,
+      "offset": 185069,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 180384,
+      "offset": 186495,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 274940,
+      "offset": 281391,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 287498,
+      "offset": 293949,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 289137,
+      "offset": 295588,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 399918,
+      "offset": 406369,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 399969,
+      "offset": 406420,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 399999,
+      "offset": 406450,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 400074,
+      "offset": 406525,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 400226,
+      "offset": 406677,
       "length": 2,
       "value": "30"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 400262,
+      "offset": 406713,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 400708,
+      "offset": 407159,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 400997,
+      "offset": 407448,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 401132,
+      "offset": 407583,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 401513,
+      "offset": 407964,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "StringLiteral",
-      "offset": 401680,
+      "offset": 408131,
       "length": 3,
       "value": "\" \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "Array",
-      "offset": 402513,
+      "offset": 408964,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/Presentation\/Capture\/ViewController\/EntrupyCaptureViewControllerV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 487044,
+      "offset": 495290,
       "length": 5,
       "value": "false"
     },
@@ -89998,140 +90018,154 @@
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 9895,
+      "offset": 9939,
+      "length": 21,
+      "value": "\"no_video_connection\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
+      "kind": "StringLiteral",
+      "offset": 10067,
+      "length": 27,
+      "value": "\"video_connection_inactive\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
+      "kind": "StringLiteral",
+      "offset": 10252,
       "length": 14,
       "value": "\"no_file_data\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 9939,
+      "offset": 10296,
       "length": 21,
       "value": "\"image_decode_failed\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 9987,
+      "offset": 10344,
       "length": 17,
       "value": "\"cgimage_missing\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10028,
+      "offset": 10385,
       "length": 14,
       "value": "\"stale_region\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10219,
+      "offset": 10576,
       "length": 15,
       "value": "\"stale_request\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10651,
+      "offset": 11008,
       "length": 24,
       "value": "\"segmentation_low_score\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10715,
+      "offset": 11072,
       "length": 31,
       "value": "\"segmentation_unexpected_shape\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10777,
+      "offset": 11134,
       "length": 22,
       "value": "\"segmentation_no_args\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10824,
+      "offset": 11181,
       "length": 16,
       "value": "\"ocr_crop_empty\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 10863,
+      "offset": 11220,
       "length": 13,
       "value": "\"blur_reject\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11005,
+      "offset": 11362,
       "length": 13,
       "value": "\"photo_error\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11043,
+      "offset": 11400,
       "length": 15,
       "value": "\"decode_failed\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11089,
+      "offset": 11446,
       "length": 21,
       "value": "\"segmentation_reject\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11133,
+      "offset": 11490,
       "length": 13,
       "value": "\"blur_reject\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11285,
+      "offset": 11642,
       "length": 32,
       "value": "\"capture_finished_without_photo\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11446,
+      "offset": 11803,
       "length": 25,
       "value": "\"photo_request_timed_out\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11654,
+      "offset": 12011,
       "length": 21,
       "value": "\"photo_not_requested\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 11844,
+      "offset": 12201,
       "length": 16,
       "value": "\"unusable_photo\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 13626,
+      "offset": 13983,
       "length": 13,
       "value": "\"save_failed\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureStoryProperties.swift",
       "kind": "StringLiteral",
-      "offset": 13685,
+      "offset": 14042,
       "length": 17,
       "value": "\"no_orchestrator\""
     },
@@ -90276,6 +90310,188 @@
       "value": "\"no_session\""
     },
     {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3847,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3865,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3882,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3910,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3948,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3976,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4000,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "StringLiteral",
+      "offset": 4792,
+      "length": 14,
+      "value": "\"photo_output\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "StringLiteral",
+      "offset": 4834,
+      "length": 18,
+      "value": "\"photo_connection\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraSnapshots.swift",
+      "kind": "StringLiteral",
+      "offset": 4876,
+      "length": 14,
+      "value": "\"video_output\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraRecoveryTracker.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1669,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraRecoveryTracker.swift",
+      "kind": "Array",
+      "offset": 1973,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraRecoveryTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2247,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "StringLiteral",
+      "offset": 499,
+      "length": 16,
+      "value": "\"unmapped_error\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "StringLiteral",
+      "offset": 641,
+      "length": 22,
+      "value": "\"media_services_reset\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "StringLiteral",
+      "offset": 828,
+      "length": 18,
+      "value": "\"camera_not_ready\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "StringLiteral",
+      "offset": 963,
+      "length": 18,
+      "value": "\"repeated_failure\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1743,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1988,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "StringLiteral",
+      "offset": 3981,
+      "length": 25,
+      "value": "\"AVFoundationErrorDomain\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "Array",
+      "offset": 4258,
+      "length": 32,
+      "value": "[-11803, -11815, -11818, -11830]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "Array",
+      "offset": 4416,
+      "length": 16,
+      "value": "[-11801, -11805]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4551,
+      "length": 6,
+      "value": "-11800"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "Array",
+      "offset": 4614,
+      "length": 16,
+      "value": "[-73239, -12780]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4751,
+      "length": 6,
+      "value": "-11819"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyCaptureCameraFailurePolicy.swift",
+      "kind": "Array",
+      "offset": 5579,
+      "length": 16,
+      "value": "[-11818, -11815]"
+    },
+    {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Domain\/EntrupyStillCaptureRequestTracker.swift",
       "kind": "BooleanLiteral",
       "offset": 2656,
@@ -90369,133 +90585,133 @@
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 23508,
+      "offset": 26413,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23643,
+      "offset": 26548,
       "length": 20,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23652,
+      "offset": 26557,
       "length": 1,
       "value": "\"x\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23662,
+      "offset": 26567,
       "length": 4,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23739,
+      "offset": 26644,
       "length": 9,
       "value": "\"%.1f MB\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "IntegerLiteral",
-      "offset": 23766,
+      "offset": 26671,
       "length": 9,
       "value": "1000000"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "BooleanLiteral",
-      "offset": 23813,
+      "offset": 26718,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23833,
+      "offset": 26738,
       "length": 13,
       "value": "\"flash fired\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23963,
+      "offset": 26868,
       "length": 46,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 23996,
+      "offset": 26901,
       "length": 2,
       "value": "\"ms after tap\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24074,
+      "offset": 26979,
       "length": 18,
       "value": "\"photo_request_id\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24139,
+      "offset": 27044,
       "length": 14,
       "value": "\"error_domain\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24197,
+      "offset": 27102,
       "length": 12,
       "value": "\"error_code\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24251,
+      "offset": 27156,
       "length": 25,
       "value": "\"underlying_error_domain\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24330,
+      "offset": 27235,
       "length": 23,
       "value": "\"underlying_error_code\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24405,
+      "offset": 27310,
       "length": 15,
       "value": "\"source_device\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24488,
+      "offset": 27393,
       "length": 24,
       "value": "\"quality_prioritization\""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "StringLiteral",
-      "offset": 24689,
+      "offset": 27594,
       "length": 4,
       "value": "\", \""
     },
     {
       "filePath": "\/Users\/vagrant\/git\/EntrupySDK\/EntrupySDK\/v2\/CoreServices\/Capture\/Infrastructure\/EntrupyCaptureStoryLogger.swift",
       "kind": "BooleanLiteral",
-      "offset": 31623,
+      "offset": 35931,
       "length": 5,
       "value": "false"
     },
