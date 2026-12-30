@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		jaWzpU8LQoiYc4VLecsAxZKzaA8=
+		7RKhf/MP1fwk+x4kkwL3Gw1RNbo=
 		</data>
 		<key>Base.lproj/EntrupyCaptureViewController.nib</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Base.lproj/EntrupyCaptureViewControllerV2.nib</key>
 		<data>
-		zsaN8mPCKMjz05mN0ladaKJs/Xs=
+		+3Twilh1QACaS1u8JXZ+WFa/BiM=
 		</data>
 		<key>Base.lproj/EntrupyTOCropViewControllerLocalizable.strings</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>EntrupyAlphaFeatureFlags.json</key>
 		<data>
-		Iiwk7lJD/Aax5kfamSnEYoLQZdE=
+		uRxntNYmMbPFeyAIlkEeU2tZCS4=
 		</data>
 		<key>EntrupyBannerView.nib</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>EntrupyCaptureStatusBannerCell.nib</key>
 		<data>
-		V5oaXBd4FGyY/YqK+TjLDEFJHM8=
+		LaiykmnHob2wKmBjN1nMBiOmPS0=
 		</data>
 		<key>EntrupyCaptureSuccessActionView.nib</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>EntrupyFeatureFlags.json</key>
 		<data>
-		D3H6AMFCXgJ0qjd9lLlwnMUvsnE=
+		2q1ZGu8cb1nKdTTA5NSuA03GI6I=
 		</data>
 		<key>EntrupyGalleryCollectionViewCell.nib</key>
 		<data>
@@ -174,7 +174,7 @@
 		</data>
 		<key>EntrupyRegionTableViewCell.nib</key>
 		<data>
-		Zdoc4RN5R+4uJA0oP7907ea3uNQ=
+		WjK0QzlJXGC9WR/L8SFYrBLeI4I=
 		</data>
 		<key>EntrupyRetakeActionRequiredCell.nib</key>
 		<data>
@@ -318,7 +318,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		JsX37/viD3CMTNSHkwTALaK5otE=
+		RnwlAaatVoloXR2/iQt9+keTZrY=
 		</data>
 		<key>Kanit-Bold.ttf</key>
 		<data>
@@ -346,7 +346,7 @@
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		0RkYvwh5ap7YRoY7QPMxGABhlbs=
+		qFNqp6bzZ7chP8bz3238VTO28O8=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -362,11 +362,11 @@
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WP/KkYm8tVOROVWK+wSrHNWFhSY=
+		4FTSuVYpscyN2z6ZI015VT6H9L4=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		0RkYvwh5ap7YRoY7QPMxGABhlbs=
+		qFNqp6bzZ7chP8bz3238VTO28O8=
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -382,7 +382,7 @@
 		</data>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		feJn0IqFFjHmWkd2rBZNO9GrlhY=
+		ETNszfOrMdjDsET4c/IQWdmKWfg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -450,7 +450,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			wDG1ODZpRI0Kh/f54O4lZPx+9J0=
+			GpaEz7UtXY3w+BmdrBXrKc6SE0M=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -549,7 +549,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			08QzxV9o+us6ALpkzuNhMcSA1Bc=
+			18acBtFrtvBuZi3Dohw4CdN2NFM=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -674,7 +674,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			pQdYuMlvfggP2nPkL0D9T0KYHfU=
+			of3bwgJmAQCQAJTL2FodMexqvCw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -692,7 +692,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			SZhRBEKEIjWBbj+D/d72ZOkBBx4=
+			FucPx4nNihA/CRR0pqK4B6sla/k=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -704,7 +704,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ibpeYIypEOI6a/Qrdln9QXG7dTSI4l+5F7Jf3dbtvRQ=
+			pod33OHRyXpdDVA1BZkVgCgkyLBBN3UQBZ5+7+oHmO4=
 			</data>
 		</dict>
 		<key>Base.lproj/EntrupyCaptureViewController.nib</key>
@@ -718,7 +718,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			EjEmzRrbo42LQvGUCtnXPJ0CvWR07XSkRqe2DYQ3D4w=
+			CmSWh7dOMXXkQI/YgI7COqysQHar93jWcd/DzeUQTpc=
 			</data>
 		</dict>
 		<key>Base.lproj/EntrupyTOCropViewControllerLocalizable.strings</key>
@@ -732,7 +732,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LOSV3/tvxiFUUrExMsrNTZEKVjAXBGTyHgvUbJGyKWc=
+			YFK8J97liq3RCVav1eiI/QMNycQxRCrIx45i9xwS4LY=
 			</data>
 		</dict>
 		<key>EntrupyBannerView.nib</key>
@@ -802,7 +802,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kLC3RbC9Z8+arTi8fgQApgbrAnoxVpOUlbcUbr2VQMw=
+			yXz5d8IJzTDv3vYDzeoCkKCqFqOQDLl5fBmDTeV8MDk=
 			</data>
 		</dict>
 		<key>EntrupyCaptureSuccessActionView.nib</key>
@@ -837,7 +837,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xnMIIOdGgm3Tf9vtqWxdLlW+CCCROUWxHFW3caGY4Mw=
+			Rvc6Kc4TKsFtXSvkg31VdHNuun0hzt8HSE89vDKlCm0=
 			</data>
 		</dict>
 		<key>EntrupyGalleryCollectionViewCell.nib</key>
@@ -998,7 +998,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RywlSx2Ih/NDGUU3aoOTZPRKMxpJVhBERczpPn3O12U=
+			aDb6Oc+eLvnRBVTSLPsFvmvrZdPzqDQZc/3qBFdt7Mo=
 			</data>
 		</dict>
 		<key>EntrupyRetakeActionRequiredCell.nib</key>
@@ -1292,7 +1292,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jbrSFwlh8p5k5xog9mkhuN/haX3vdVUPoSQQsIRkUfg=
+			A5Ic2i9zUzKN5N1g3HFNnYTe6zsx5vygAdwOmgNOPdg=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -1320,14 +1320,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XnEnRXnBwmGnlvJJ4FuaGnYGJO7vtTXJKfaFNfBHZgQ=
+			uhNp0+UjeGGDmNcWZr/8A9fvUPex6pI/ExZ7KXWZnYA=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jbrSFwlh8p5k5xog9mkhuN/haX3vdVUPoSQQsIRkUfg=
+			A5Ic2i9zUzKN5N1g3HFNnYTe6zsx5vygAdwOmgNOPdg=
 			</data>
 		</dict>
 		<key>Modules/EntrupySDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -1355,7 +1355,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ng94LpGggEs2Or4QeyA09KSsptiDfcp41oy5D7PhxQw=
+			8TeRCCPdJ3ZCCTpeqN1zM+uL0taQrsW2ia1v3KelV6U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -1430,7 +1430,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c4YPz1T8nzJJRRs7fqNdmfY+9lVm//kMVLyV+g7ISXw=
+			anqQfeZjKWlHzH8qVtc9cxfYlQnT2Ax1aYmPCByCPGc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1529,7 +1529,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			soFYso3+772A+jO0fiPNNvfdQePZxdo3UAGt5VxyXLc=
+			I/f8Pt6UcSIcsNFws2i8JpXpnv7FAbY5clgYQfzIepU=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1660,7 +1660,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iNSlhW6nV0QWs619vNJZv0m7kOVbvHI5lvYvkoJmQNs=
+			YkPAtDYOvvmRUqAOGIqYXusZiKlSs2Zss2G5lU6btgw=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -1678,7 +1678,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Z998qeJ6ipf6PL+1hcjuok3zyFmD6cGtgCKcjMCaax0=
+			Df/23Ms55ax836Q1eJ++S7HPz/1eL6VVjOJ18Ij29EM=
 			</data>
 			<key>optional</key>
 			<true/>

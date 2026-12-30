@@ -36,5 +36,6 @@
     "instructionToastPosition": "top",
     "multipartUploadEnabled": false,
     "appUpdatePolicy": true,
-    "favoriteBrands": false
+    "favoriteBrands": false,
+    "hubspotFaq": false
 }
